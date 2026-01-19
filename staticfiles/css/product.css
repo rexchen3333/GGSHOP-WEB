@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    background: #f2f2f2;
+}
+.main-wrapper {
+    display: grid;
+    grid-template-columns: 100px 1fr 420px;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.image-panel {
+    width: 100%;
+}
+.main-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+
+.thumb-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 90px;              
+}
+
+.thumb-item {
+    width: 80px;               
+    height: 80px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #f3f3f3;       
+    cursor: pointer;
+}
+
+.thumb-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+    transition: .2s;
+}
+
+.thumb-item:hover img {
+    transform: scale(1.05);
+}
+
+
+.info-panel {
+    width: 100%;
+    justify-self: end;
+    padding-right: 0;
+}
+
+.title {
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+
+.promo-box {
+    background: #ececec;
+    padding: 20px;
+    border-radius: 6px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+
+.price-box {
+    margin: 10px 0 25px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #777;
+    font-size: 18px;
+}
+
+.new-price {
+    display: block;
+    margin-top: 5px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+
+.preorder-box {
+    background: #404040;
+    color: white;
+    padding: 25px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+
+.qty-selector {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.qty-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #ddd;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.qty-btn:hover {
+    background: #bbb;
+}
+
+
+.buy-btn {
+    width: 100%;
+    padding: 16px 0;
+    background: #505050;
+    color: white;
+    border: none;
+    font-size: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.size-box {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.size-box label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.size-select {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background: #f7f7f7;
+}
+
+
+.desc-wrapper {
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+
+.desc-header {
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding-bottom: 10px;
+    font-weight: 100;
+}
+
+.toggle-btn {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.desc-content {
+    margin-top: 15px;
+    line-height: 1.7;
+    font-size: 15px;
+    color: #333;
+}
+
+
+.desc-highlight {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+
+.desc-content h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+.desc-list {
+    padding-left: 20px;
+    list-style: disc;
+    margin-bottom: 20px;
+}
+
+.desc-list li {
+    margin-bottom: 8px;
+}
+.hidden {
+    display: none;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.favorite-icon {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.favorite-icon:hover {
+  transform: scale(1.1);
+}
+
+

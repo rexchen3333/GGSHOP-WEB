@@ -1,0 +1,66 @@
+{% extends "GGshopping.html" %}
+{% load static %}
+{% block title %}
+  <title>購物車</title>
+{% endblock title %}
+{% block head %}
+<link rel="stylesheet" href="{% static 'css/cart.css' %}">
+{% endblock head %}
+
+{% block content %}
+<h1 class="cart-title">購物車</h1>
+
+<div class="cart-toolbar">
+  <label>
+    <input type="checkbox" id="selectAll"> 全選
+  </label>
+  <button id="deleteSelected" class="btn-clear" disabled>
+    刪除選取商品
+  </button>
+</div>
+
+<div class="cart-page">
+  <div id="cart-container" class="cart-container"></div>
+  <a href="/shop/" class="cart-back">← 繼續購物</a>
+  
+    <div class="cart-summary">
+      <div class="row">
+        <span>商品小計</span>
+        <span id="cart-subtotal">NT$ 0</span>
+      </div>
+
+      <div id="coupon-hint" class="coupon-hint" style="display:none;"></div>
+      <div id="coupon-row" class="coupon-row" style="display:none;">
+        <label class="coupon-toggle">
+          <input type="checkbox" id="useCoupon">
+          使用優惠券
+        </label>
+        <div id="coupon-list" class="coupon-list"></div>
+
+        <div id="coupon-text" class="coupon-text"></div>
+        <div class="row">
+          <span>優惠折扣</span>
+          <span>- <span id="cart-discount">NT$ 0</span></span>
+        </div>
+      </div>
+
+      <div class="row total">
+        <span>結帳金額</span>
+        <span id="cart-final-total">NT$ 0</span>
+      </div>
+
+      <div class="cart-hint">※ 實際結帳金額將於結帳頁再次確認</div>
+
+      <button id="checkoutBtn" class="btn-checkout" disabled type="button">
+        前往結帳
+      </button>
+    </div>
+    <p id="cart-empty" class="cart-empty" style="display:none;">
+      購物車是空的
+    </p>
+</div>
+{% endblock content %}
+
+{% block extra_js %}
+<script src="{% static 'js/cart.js' %}"></script>
+{% endblock extra_js %}
